@@ -1,0 +1,83 @@
+# Confidential assignment materials
+/data/
+/backups/
+*.pdf
+
+# Environment variables and local credentials
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+/secrets/
+secrets.json
+secrets.local.*
+api_keys.*
+credentials.json
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Local SQLite databases and sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Generated output and financial reports
+/output/
+/reports/
+financial_report*
+financial-report*
+mis_report*
+mis-report*
+
+# IDE settings
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+*.suo
+*.user
+
+# Private exploratory analysis
+/docs/data_analysis.md
+
+# Python packaging output
+/build/
+/dist/
+*.egg-info/
+
+# Private reconciliation exports
+matches.csv
+reconciliation_evidence.json
+
+# Core financial exports
+exceptions.csv
+mis_summary.json
+
+.venv-dashboard/
+
+# Private compiled rules and standard exports
+.rule-cache/
+standard_records.csv
+standard_records_provenance.jsonl
+
+# Private captures and local verification files
+/screenshots/
+/recordings/
+*.png
+*.jpg
+*.mp4
+*.webm
+*.zip
+/tmp/
+*.tmp
+*.log

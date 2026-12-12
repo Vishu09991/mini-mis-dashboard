@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zenalyst-mini-mis-dashboard"
+version = "0.1.0"
+description = "Foundation for the Mini MIS Dashboard"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.50,<2"]
+
+[project.scripts]
+run = "mis_dashboard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"mis_dashboard.db" = ["schema.sql"]
+"mis_dashboard.dashboard" = ["style.css"]

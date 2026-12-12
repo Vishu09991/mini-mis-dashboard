@@ -1,0 +1,1 @@
+"""Financial exception classification."""

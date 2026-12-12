@@ -1,0 +1,1 @@
+"""Mini MIS Dashboard package."""
